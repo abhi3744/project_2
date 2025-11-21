@@ -1,0 +1,1717 @@
+======================================================================
+PDF LAYOUT ANALYSIS REPORT
+======================================================================
+
+Document: sample-report.pdf
+Total Pages: 10
+
+----------------------------------------------------------------------
+PAGE 1
+----------------------------------------------------------------------
+Total Elements: 36
+
+Element Counts:
+  • plain text: 36
+
+Elements (top to bottom):
+
+  1. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-375, y=-312)
+     Size: 1232x632px
+
+  2. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=159, y=-267)
+     Size: 1238x538px
+
+  3. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-479, y=-247)
+     Size: 1138x902px
+
+  4. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=363, y=-184)
+     Size: 1239x425px
+
+  5. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-156, y=-126)
+     Size: 1227x255px
+
+  6. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-399, y=-114)
+     Size: 1237x229px
+
+  7. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=506, y=-88)
+     Size: 1241x542px
+
+  8. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=208, y=-79)
+     Size: 1229x257px
+
+  9. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-418, y=-50)
+     Size: 1227x99px
+
+  10. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-162, y=-46)
+     Size: 1208x91px
+
+  11. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=373, y=-24)
+     Size: 1016x48px
+
+  12. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=137, y=-22)
+     Size: 692x44px
+
+  13. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-199, y=-15)
+     Size: 813x30px
+
+  14. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=369, y=-8)
+     Size: 995x16px
+
+  15. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=142, y=-7)
+     Size: 641x15px
+
+  16. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-3, y=-6)
+     Size: 643x12px
+
+  17. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-185, y=-5)
+     Size: 382x11px
+
+  18. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-218, y=0)
+     Size: 973x629px
+
+  19. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=525, y=59)
+     Size: 1241x542px
+
+  20. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-25, y=180)
+     Size: 850x628px
+
+  21. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-268, y=191)
+     Size: 539x606px
+
+  22. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-431, y=268)
+     Size: 1118x865px
+
+  23. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-230, y=285)
+     Size: 804x1517px
+
+  24. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=272, y=297)
+     Size: 595x628px
+
+  25. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=45, y=341)
+     Size: 166x728px
+
+  26. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-75, y=388)
+     Size: 151x860px
+
+  27. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-207, y=460)
+     Size: 1764x1260px
+
+  28. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=46, y=706)
+     Size: 796x1506px
+
+  29. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-286, y=784)
+     Size: 787x1651px
+
+  30. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-605, y=786)
+     Size: 1207x1741px
+
+  31. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-6, y=838)
+     Size: 12x1752px
+
+  32. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-12, y=864)
+     Size: 19x1756px
+
+  33. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-71, y=867)
+     Size: 141x1755px
+
+  34. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=191, y=868)
+     Size: 1180x1755px
+
+  35. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-89, y=868)
+     Size: 634x1755px
+
+  36. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-193, y=869)
+     Size: 429x1754px
+
+----------------------------------------------------------------------
+PAGE 10
+----------------------------------------------------------------------
+Total Elements: 24
+
+Element Counts:
+  • plain text: 24
+
+Elements (top to bottom):
+
+  1. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-452, y=-514)
+     Size: 1130x1288px
+
+  2. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=252, y=-267)
+     Size: 1234x538px
+
+  3. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=388, y=-158)
+     Size: 1230x410px
+
+  4. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-515, y=-118)
+     Size: 1210x240px
+
+  5. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=501, y=-99)
+     Size: 1241x541px
+
+  6. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-507, y=-52)
+     Size: 1208x103px
+
+  7. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=138, y=-21)
+     Size: 691x42px
+
+  8. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-252, y=-13)
+     Size: 798x27px
+
+  9. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=55, y=-5)
+     Size: 920x10px
+
+  10. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-440, y=23)
+     Size: 1118x1252px
+
+  11. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=519, y=56)
+     Size: 1241x539px
+
+  12. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-206, y=66)
+     Size: 662x277px
+
+  13. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-434, y=88)
+     Size: 1111x479px
+
+  14. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-103, y=222)
+     Size: 449x1051px
+
+  15. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=157, y=285)
+     Size: 717x736px
+
+  16. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=120, y=363)
+     Size: 358x899px
+
+  17. PLAIN TEXT
+     Confidence: 700.00%
+     Position: (x=434, y=464)
+     Size: 1103x1180px
+
+  18. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-227, y=464)
+     Size: 1107x1180px
+
+  19. PLAIN TEXT
+     Confidence: 700.00%
+     Position: (x=35, y=468)
+     Size: 303x1175px
+
+  20. PLAIN TEXT
+     Confidence: 700.00%
+     Position: (x=176, y=468)
+     Size: 567x1178px
+
+  21. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-491, y=740)
+     Size: 1125x1663px
+
+  22. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-266, y=797)
+     Size: 1109x1652px
+
+  23. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=521, y=802)
+     Size: 1118x1648px
+
+  24. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-117, y=868)
+     Size: 236x1755px
+
+----------------------------------------------------------------------
+PAGE 2
+----------------------------------------------------------------------
+Total Elements: 26
+
+Element Counts:
+  • plain text: 26
+
+Elements (top to bottom):
+
+  1. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-724, y=-702)
+     Size: 920x1412px
+
+  2. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-420, y=-631)
+     Size: 925x1367px
+
+  3. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-415, y=-299)
+     Size: 1240x600px
+
+  4. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=270, y=-269)
+     Size: 1237x538px
+
+  5. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=474, y=-185)
+     Size: 1239x492px
+
+  6. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-143, y=-130)
+     Size: 1229x262px
+
+  7. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-458, y=-113)
+     Size: 1235x228px
+
+  8. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=504, y=-94)
+     Size: 1241x542px
+
+  9. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-258, y=-56)
+     Size: 745x1379px
+
+  10. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-178, y=-53)
+     Size: 1207x104px
+
+  11. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-457, y=-47)
+     Size: 1228x93px
+
+  12. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-484, y=-41)
+     Size: 445x82px
+
+  13. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=137, y=-22)
+     Size: 693x44px
+
+  14. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-238, y=-14)
+     Size: 793x28px
+
+  15. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-207, y=-13)
+     Size: 412x27px
+
+  16. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=81, y=-6)
+     Size: 651x12px
+
+  17. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-11, y=-1)
+     Size: 24x1437px
+
+  18. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=521, y=60)
+     Size: 1241x541px
+
+  19. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-455, y=279)
+     Size: 1135x1300px
+
+  20. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-132, y=350)
+     Size: 553x768px
+
+  21. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-202, y=576)
+     Size: 642x1281px
+
+  22. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-485, y=675)
+     Size: 1126x1669px
+
+  23. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-266, y=797)
+     Size: 1109x1652px
+
+  24. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=518, y=801)
+     Size: 1118x1649px
+
+  25. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=20, y=868)
+     Size: 855x1755px
+
+  26. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-116, y=868)
+     Size: 234x1755px
+
+----------------------------------------------------------------------
+PAGE 3
+----------------------------------------------------------------------
+Total Elements: 36
+
+Element Counts:
+  • plain text: 36
+
+Elements (top to bottom):
+
+  1. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=183, y=-259)
+     Size: 1236x524px
+
+  2. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-254, y=-236)
+     Size: 1797x777px
+
+  3. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=376, y=-148)
+     Size: 1235x392px
+
+  4. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-534, y=-133)
+     Size: 1227x270px
+
+  5. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-116, y=-127)
+     Size: 1209x256px
+
+  6. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=504, y=-90)
+     Size: 1240x539px
+
+  7. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-162, y=-51)
+     Size: 802x103px
+
+  8. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-516, y=-49)
+     Size: 1213x96px
+
+  9. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=217, y=-49)
+     Size: 1202x242px
+
+  10. PLAIN TEXT
+     Confidence: 600.00%
+     Position: (x=-184, y=-35)
+     Size: 1752x70px
+
+  11. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=6, y=-24)
+     Size: 646x47px
+
+  12. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=367, y=-24)
+     Size: 1021x48px
+
+  13. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-266, y=-13)
+     Size: 806x26px
+
+  14. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=143, y=-7)
+     Size: 641x14px
+
+  15. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=369, y=-7)
+     Size: 1015x14px
+
+  16. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-50, y=-5)
+     Size: 628x10px
+
+  17. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-168, y=-5)
+     Size: 370x10px
+
+  18. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-436, y=2)
+     Size: 1113x724px
+
+  19. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=521, y=50)
+     Size: 1241x539px
+
+  20. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-150, y=66)
+     Size: 533x275px
+
+  21. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-437, y=123)
+     Size: 1117x1368px
+
+  22. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-274, y=160)
+     Size: 1077x412px
+
+  23. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=596, y=198)
+     Size: 1240x552px
+
+  24. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-132, y=272)
+     Size: 269x618px
+
+  25. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=40, y=274)
+     Size: 153x615px
+
+  26. PLAIN TEXT
+     Confidence: 600.00%
+     Position: (x=-264, y=393)
+     Size: 1108x825px
+
+  27. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=201, y=465)
+     Size: 1752x1022px
+
+  28. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-452, y=693)
+     Size: 1126x1532px
+
+  29. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-266, y=796)
+     Size: 1109x1653px
+
+  30. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=450, y=799)
+     Size: 1118x1651px
+
+  31. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=51, y=801)
+     Size: 142x1648px
+
+  32. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-6, y=838)
+     Size: 12x1752px
+
+  33. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-173, y=848)
+     Size: 411x1749px
+
+  34. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-13, y=864)
+     Size: 21x1756px
+
+  35. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=20, y=868)
+     Size: 855x1755px
+
+  36. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-75, y=868)
+     Size: 148x1755px
+
+----------------------------------------------------------------------
+PAGE 4
+----------------------------------------------------------------------
+Total Elements: 31
+
+Element Counts:
+  • plain text: 31
+
+Elements (top to bottom):
+
+  1. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=223, y=-276)
+     Size: 1236x553px
+
+  2. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=417, y=-185)
+     Size: 1236x477px
+
+  3. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-248, y=-126)
+     Size: 1219x254px
+
+  4. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-514, y=-124)
+     Size: 1219x251px
+
+  5. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=503, y=-93)
+     Size: 1240x539px
+
+  6. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-515, y=-49)
+     Size: 1218x97px
+
+  7. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-260, y=-46)
+     Size: 1193x91px
+
+  8. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=378, y=-23)
+     Size: 1011x46px
+
+  9. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=137, y=-21)
+     Size: 692x42px
+
+  10. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-263, y=-13)
+     Size: 803x26px
+
+  11. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=143, y=-7)
+     Size: 641x14px
+
+  12. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=370, y=-7)
+     Size: 994x14px
+
+  13. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-52, y=-5)
+     Size: 630x10px
+
+  14. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-168, y=-5)
+     Size: 371x10px
+
+  15. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=518, y=51)
+     Size: 1241x538px
+
+  16. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-419, y=56)
+     Size: 1078x620px
+
+  17. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-198, y=64)
+     Size: 645x280px
+
+  18. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-123, y=217)
+     Size: 251x519px
+
+  19. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-425, y=309)
+     Size: 1119x1386px
+
+  20. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=131, y=340)
+     Size: 1104x879px
+
+  21. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-185, y=360)
+     Size: 338x977px
+
+  22. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-146, y=368)
+     Size: 501x826px
+
+  23. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=151, y=498)
+     Size: 1753x1113px
+
+  24. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-115, y=529)
+     Size: 515x1379px
+
+  25. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=121, y=674)
+     Size: 1061x1384px
+
+  26. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-266, y=796)
+     Size: 1109x1652px
+
+  27. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=519, y=800)
+     Size: 1117x1650px
+
+  28. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=50, y=800)
+     Size: 143x1649px
+
+  29. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-571, y=833)
+     Size: 1166x1754px
+
+  30. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-6, y=839)
+     Size: 12x1752px
+
+  31. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-174, y=848)
+     Size: 411x1749px
+
+----------------------------------------------------------------------
+PAGE 5
+----------------------------------------------------------------------
+Total Elements: 40
+
+Element Counts:
+  • plain text: 40
+
+Elements (top to bottom):
+
+  1. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-208, y=-546)
+     Size: 1826x1105px
+
+  2. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-437, y=-482)
+     Size: 1112x1402px
+
+  3. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=219, y=-263)
+     Size: 1237x531px
+
+  4. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=378, y=-161)
+     Size: 1237x402px
+
+  5. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-523, y=-132)
+     Size: 1230x267px
+
+  6. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-197, y=-130)
+     Size: 1221x262px
+
+  7. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=505, y=-89)
+     Size: 1241x541px
+
+  8. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=212, y=-46)
+     Size: 1216x242px
+
+  9. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-505, y=-44)
+     Size: 1214x87px
+
+  10. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-265, y=-43)
+     Size: 1192x85px
+
+  11. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=372, y=-23)
+     Size: 1017x46px
+
+  12. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-275, y=-20)
+     Size: 1792x752px
+
+  13. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=135, y=-20)
+     Size: 694x40px
+
+  14. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-262, y=-13)
+     Size: 804x26px
+
+  15. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=141, y=-7)
+     Size: 643x14px
+
+  16. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=361, y=-7)
+     Size: 1000x14px
+
+  17. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-50, y=-5)
+     Size: 628x10px
+
+  18. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-162, y=-5)
+     Size: 367x10px
+
+  19. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-249, y=9)
+     Size: 1118x1443px
+
+  20. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-430, y=30)
+     Size: 1101x671px
+
+  21. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-159, y=65)
+     Size: 568x279px
+
+  22. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=571, y=137)
+     Size: 1242x526px
+
+  23. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-252, y=162)
+     Size: 1042x410px
+
+  24. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-122, y=215)
+     Size: 247x520px
+
+  25. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-434, y=226)
+     Size: 1116x1014px
+
+  26. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=97, y=236)
+     Size: 1111x1012px
+
+  27. PLAIN TEXT
+     Confidence: 400.00%
+     Position: (x=-97, y=263)
+     Size: 551x1013px
+
+  28. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-14, y=291)
+     Size: 272x669px
+
+  29. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-194, y=432)
+     Size: 728x1418px
+
+  30. PLAIN TEXT
+     Confidence: 400.00%
+     Position: (x=461, y=518)
+     Size: 959x1078px
+
+  31. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-662, y=608)
+     Size: 1067x1723px
+
+  32. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-45, y=795)
+     Size: 91x1651px
+
+  33. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-266, y=796)
+     Size: 1109x1652px
+
+  34. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=50, y=800)
+     Size: 144x1648px
+
+  35. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-565, y=833)
+     Size: 1158x1754px
+
+  36. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-6, y=840)
+     Size: 12x1751px
+
+  37. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-169, y=848)
+     Size: 407x1749px
+
+  38. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-12, y=864)
+     Size: 20x1756px
+
+  39. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=20, y=868)
+     Size: 855x1755px
+
+  40. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=218, y=869)
+     Size: 1237x1754px
+
+----------------------------------------------------------------------
+PAGE 6
+----------------------------------------------------------------------
+Total Elements: 31
+
+Element Counts:
+  • plain text: 31
+
+Elements (top to bottom):
+
+  1. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=235, y=-274)
+     Size: 1235x549px
+
+  2. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=448, y=-220)
+     Size: 1238x546px
+
+  3. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-521, y=-119)
+     Size: 1216x241px
+
+  4. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-119, y=-103)
+     Size: 1192x205px
+
+  5. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=503, y=-94)
+     Size: 1241x537px
+
+  6. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-512, y=-48)
+     Size: 1215x94px
+
+  7. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-275, y=-44)
+     Size: 1190x87px
+
+  8. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=385, y=-23)
+     Size: 1005x46px
+
+  9. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=140, y=-21)
+     Size: 690x42px
+
+  10. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-258, y=-13)
+     Size: 801x27px
+
+  11. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=149, y=-7)
+     Size: 635x14px
+
+  12. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=382, y=-7)
+     Size: 986x14px
+
+  13. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-49, y=-5)
+     Size: 629x10px
+
+  14. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-173, y=-5)
+     Size: 374x10px
+
+  15. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-418, y=56)
+     Size: 1077x621px
+
+  16. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=520, y=56)
+     Size: 1241x536px
+
+  17. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-231, y=67)
+     Size: 712x275px
+
+  18. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-187, y=184)
+     Size: 620x1038px
+
+  19. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-127, y=217)
+     Size: 256x518px
+
+  20. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=136, y=268)
+     Size: 1134x1038px
+
+  21. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-60, y=286)
+     Size: 121x686px
+
+  22. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=262, y=288)
+     Size: 1756x706px
+
+  23. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-143, y=499)
+     Size: 578x1500px
+
+  24. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-73, y=636)
+     Size: 146x1341px
+
+  25. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=65, y=724)
+     Size: 168x1486px
+
+  26. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-266, y=797)
+     Size: 1109x1652px
+
+  27. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=521, y=801)
+     Size: 1117x1649px
+
+  28. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-565, y=834)
+     Size: 1161x1754px
+
+  29. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-6, y=838)
+     Size: 12x1752px
+
+  30. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-116, y=868)
+     Size: 234x1755px
+
+  31. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=20, y=868)
+     Size: 855x1755px
+
+----------------------------------------------------------------------
+PAGE 7
+----------------------------------------------------------------------
+Total Elements: 37
+
+Element Counts:
+  • plain text: 37
+
+Elements (top to bottom):
+
+  1. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-583, y=-588)
+     Size: 1078x1572px
+
+  2. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=283, y=-268)
+     Size: 1236x540px
+
+  3. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=396, y=-166)
+     Size: 1231x408px
+
+  4. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-33, y=-114)
+     Size: 1231x230px
+
+  5. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-531, y=-113)
+     Size: 1225x229px
+
+  6. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=502, y=-98)
+     Size: 1241x542px
+
+  7. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=248, y=-55)
+     Size: 1201x245px
+
+  8. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-525, y=-48)
+     Size: 1219x95px
+
+  9. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-244, y=-44)
+     Size: 807x89px
+
+  10. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=385, y=-23)
+     Size: 1004x46px
+
+  11. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=137, y=-20)
+     Size: 693x40px
+
+  12. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-230, y=-13)
+     Size: 825x27px
+
+  13. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=144, y=-7)
+     Size: 640x14px
+
+  14. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=378, y=-7)
+     Size: 988x14px
+
+  15. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-51, y=-5)
+     Size: 629x10px
+
+  16. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-174, y=-5)
+     Size: 375x11px
+
+  17. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-420, y=4)
+     Size: 1083x721px
+
+  18. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-222, y=44)
+     Size: 979x1539px
+
+  19. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=516, y=45)
+     Size: 1242x544px
+
+  20. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-271, y=65)
+     Size: 793x276px
+
+  21. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=595, y=210)
+     Size: 1240x551px
+
+  22. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-332, y=214)
+     Size: 970x720px
+
+  23. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-127, y=219)
+     Size: 257x517px
+
+  24. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-117, y=316)
+     Size: 478x720px
+
+  25. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-523, y=349)
+     Size: 1125x1673px
+
+  26. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=98, y=371)
+     Size: 367x896px
+
+  27. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=213, y=460)
+     Size: 1755x1059px
+
+  28. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-168, y=589)
+     Size: 1754x1335px
+
+  29. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=90, y=620)
+     Size: 368x1530px
+
+  30. PLAIN TEXT
+     Confidence: 700.00%
+     Position: (x=-88, y=744)
+     Size: 177x1614px
+
+  31. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-266, y=796)
+     Size: 1109x1652px
+
+  32. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=516, y=800)
+     Size: 1118x1650px
+
+  33. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=50, y=800)
+     Size: 143x1648px
+
+  34. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-570, y=832)
+     Size: 1163x1754px
+
+  35. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-6, y=842)
+     Size: 12x1751px
+
+  36. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-173, y=848)
+     Size: 410x1748px
+
+  37. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-12, y=864)
+     Size: 20x1756px
+
+----------------------------------------------------------------------
+PAGE 8
+----------------------------------------------------------------------
+Total Elements: 28
+
+Element Counts:
+  • plain text: 28
+
+Elements (top to bottom):
+
+  1. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-332, y=-517)
+     Size: 1939x1692px
+
+  2. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=262, y=-269)
+     Size: 1235x539px
+
+  3. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=414, y=-173)
+     Size: 1233x468px
+
+  4. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-524, y=-116)
+     Size: 1227x236px
+
+  5. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=501, y=-101)
+     Size: 1241x541px
+
+  6. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-507, y=-47)
+     Size: 1211x93px
+
+  7. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-268, y=-44)
+     Size: 1183x87px
+
+  8. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=386, y=-23)
+     Size: 1004x46px
+
+  9. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=140, y=-21)
+     Size: 690x42px
+
+  10. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-254, y=-13)
+     Size: 799x26px
+
+  11. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=147, y=-7)
+     Size: 637x15px
+
+  12. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=384, y=-7)
+     Size: 985x15px
+
+  13. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-6, y=-5)
+     Size: 647x11px
+
+  14. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-170, y=-5)
+     Size: 372x10px
+
+  15. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=519, y=59)
+     Size: 1241x541px
+
+  16. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-250, y=64)
+     Size: 749x284px
+
+  17. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-188, y=96)
+     Size: 623x999px
+
+  18. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-419, y=108)
+     Size: 1078x517px
+
+  19. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=136, y=216)
+     Size: 1133x934px
+
+  20. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=238, y=369)
+     Size: 769x1422px
+
+  21. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-143, y=461)
+     Size: 576x1428px
+
+  22. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-727, y=576)
+     Size: 1012x1735px
+
+  23. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=65, y=685)
+     Size: 168x1416px
+
+  24. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-266, y=796)
+     Size: 1109x1652px
+
+  25. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=517, y=800)
+     Size: 1117x1650px
+
+  26. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-569, y=833)
+     Size: 1169x1754px
+
+  27. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-6, y=839)
+     Size: 12x1751px
+
+  28. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-116, y=868)
+     Size: 233x1755px
+
+----------------------------------------------------------------------
+PAGE 9
+----------------------------------------------------------------------
+Total Elements: 33
+
+Element Counts:
+  • plain text: 33
+
+Elements (top to bottom):
+
+  1. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=441, y=-272)
+     Size: 1236x545px
+
+  2. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=50, y=-264)
+     Size: 1235x535px
+
+  3. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-451, y=-197)
+     Size: 1123x1505px
+
+  4. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=374, y=-141)
+     Size: 1207x398px
+
+  5. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-517, y=-120)
+     Size: 1199x243px
+
+  6. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=504, y=-103)
+     Size: 1241x542px
+
+  7. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-512, y=-47)
+     Size: 1199x93px
+
+  8. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-288, y=-41)
+     Size: 1173x81px
+
+  9. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=382, y=-23)
+     Size: 1008x46px
+
+  10. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=138, y=-20)
+     Size: 691x40px
+
+  11. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-258, y=-12)
+     Size: 802x25px
+
+  12. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=143, y=-7)
+     Size: 640x15px
+
+  13. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=377, y=-7)
+     Size: 989x14px
+
+  14. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-51, y=-5)
+     Size: 630x10px
+
+  15. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-129, y=31)
+     Size: 483x1063px
+
+  16. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=519, y=59)
+     Size: 1242x541px
+
+  17. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-222, y=65)
+     Size: 687x280px
+
+  18. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-419, y=89)
+     Size: 1080x479px
+
+  19. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=-122, y=173)
+     Size: 251x427px
+
+  20. PLAIN TEXT
+     Confidence: 300.00%
+     Position: (x=-283, y=176)
+     Size: 1118x1041px
+
+  21. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=46, y=213)
+     Size: 146x1042px
+
+  22. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=-23, y=255)
+     Size: 872x619px
+
+  23. PLAIN TEXT
+     Confidence: 800.00%
+     Position: (x=291, y=267)
+     Size: 867x614px
+
+  24. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-436, y=372)
+     Size: 1116x1503px
+
+  25. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-80, y=383)
+     Size: 161x851px
+
+  26. PLAIN TEXT
+     Confidence: 100.00%
+     Position: (x=93, y=487)
+     Size: 993x1057px
+
+  27. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=399, y=489)
+     Size: 1029x1056px
+
+  28. PLAIN TEXT
+     Confidence: 400.00%
+     Position: (x=83, y=490)
+     Size: 390x1056px
+
+  29. PLAIN TEXT
+     Confidence: 600.00%
+     Position: (x=393, y=716)
+     Size: 1477x1514px
+
+  30. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-488, y=748)
+     Size: 1126x1731px
+
+  31. PLAIN TEXT
+     Confidence: 700.00%
+     Position: (x=-52, y=754)
+     Size: 349x1557px
+
+  32. PLAIN TEXT
+     Confidence: 900.00%
+     Position: (x=-266, y=795)
+     Size: 1109x1653px
+
+  33. PLAIN TEXT
+     Confidence: 200.00%
+     Position: (x=-114, y=869)
+     Size: 230x1754px
+

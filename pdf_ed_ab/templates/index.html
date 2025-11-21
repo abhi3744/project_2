@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI PDF Editor</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .toolbar {
+            background: #2c3e50;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .toolbar h1 {
+            font-size: 24px;
+            font-weight: 600;
+        }
+
+        .toolbar-controls {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+
+        .btn-primary {
+            background: #3498db;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #2980b9;
+        }
+
+        .btn-success {
+            background: #27ae60;
+            color: white;
+        }
+
+        .btn-success:hover {
+            background: #229954;
+        }
+
+        .file-input {
+            display: none;
+        }
+
+        .page-nav {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .page-nav button {
+            padding: 8px 15px;
+            background: #34495e;
+            color: white;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+
+        .page-nav button:hover {
+            background: #2c3e50;
+        }
+
+        .page-nav button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .editor-container {
+            display: flex;
+            height: calc(100vh - 70px);
+        }
+
+        .canvas-container {
+            flex: 1;
+            position: relative;
+            overflow: auto;
+            background: #ecf0f1;
+            padding: 20px;
+        }
+
+        .pdf-page {
+            position: relative;
+            margin: 0 auto;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            background: white;
+        }
+
+        #pageImage {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .text-region {
+            position: absolute;
+            border: none;
+            cursor: text;
+            background: transparent;
+            overflow: visible;
+        }
+
+        .text-region:hover {
+            z-index: 10;
+        }
+
+        .region-label {
+            display: none;
+        }
+
+        .text-content {
+            width: 100%;
+            height: 100%;
+            padding: 0;
+            margin: 0;
+            border: none;
+            outline: none;
+            background: transparent;
+            font-family: 'Times New Roman', serif;
+            line-height: 1.2;
+            overflow: hidden;
+            resize: none;
+            word-wrap: break-word;
+            white-space: pre-wrap;
+        }
+
+        .text-content:focus {
+            outline: 1px solid rgba(52, 152, 219, 0.3);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .editor-panel {
+            width: 350px;
+            background: white;
+            border-left: 1px solid #ddd;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .editor-header {
+            padding: 20px;
+            background: #34495e;
+            color: white;
+        }
+
+        .editor-header h2 {
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        .editor-header p {
+            font-size: 12px;
+            opacity: 0.8;
+        }
+
+        .editor-body {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+        }
+
+        .info-card {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+
+        .info-card h3 {
+            font-size: 14px;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        .info-card p {
+            margin: 5px 0;
+            font-size: 13px;
+            color: #555;
+        }
+
+        .help-text {
+            background: #e8f5e9;
+            border-left: 4px solid #27ae60;
+            padding: 12px;
+            margin-top: 15px;
+            border-radius: 3px;
+        }
+
+        .help-text p {
+            margin: 5px 0;
+            font-size: 13px;
+            color: #2c3e50;
+        }
+
+        .status-bar {
+            padding: 10px 20px;
+            background: #ecf0f1;
+            border-top: 1px solid #ddd;
+            font-size: 13px;
+            color: #555;
+        }
+
+        .welcome-screen {
+            text-align: center;
+            padding: 100px 50px;
+            color: #555;
+        }
+
+        .welcome-screen h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+
+        .welcome-screen p {
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 50px;
+            font-size: 18px;
+            color: #555;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #3498db;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="toolbar">
+        <h1>📄 AI PDF Editor</h1>
+        <div class="toolbar-controls">
+            <input type="file" id="fileInput" class="file-input" accept=".pdf">
+            <button class="btn btn-primary" onclick="document.getElementById('fileInput').click()">
+                📤 Upload PDF
+            </button>
+            <div class="page-nav" id="pageNav" style="display: none;">
+                <button id="prevPage">◀ Previous</button>
+                <span id="pageInfo">Page 1 of 1</span>
+                <button id="nextPage">Next ▶</button>
+            </div>
+            <button class="btn btn-success" id="downloadBtn" style="display: none;">
+                💾 Download PDF
+            </button>
+        </div>
+    </div>
+
+    <div class="editor-container">
+        <div class="canvas-container">
+            <div id="content">
+                <div class="welcome-screen">
+                    <h2>Welcome to AI PDF Editor</h2>
+                    <p>Upload a PDF to get started. The AI will detect text regions that you can click and edit.</p>
+                    <button class="btn btn-primary" onclick="document.getElementById('fileInput').click()">
+                        Upload Your PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="editor-panel" id="editorPanel" style="display: none;">
+            <div class="editor-header">
+                <h2>ℹ️ Information</h2>
+                <p>Direct inline editing enabled</p>
+            </div>
+            <div class="editor-body">
+                <div class="help-text">
+                    <p><strong>💡 How to Edit:</strong></p>
+                    <p>• Click directly on any text to edit it</p>
+                    <p>• Type to modify the content</p>
+                    <p>• Changes save automatically</p>
+                    <p>• Hover to see region type</p>
+                </div>
+                <div id="regionStats" class="info-card" style="margin-top: 20px;">
+                    <h3>📊 Page Statistics</h3>
+                    <p id="statsContent">No regions detected</p>
+                </div>
+                <div id="selectedInfo" style="display: none;" class="info-card">
+                    <h3>✏️ Current Selection</h3>
+                    <p id="selectedDetails"></p>
+                </div>
+            </div>
+            <div class="status-bar">
+                <span id="statusText">Ready</span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentPDF = null;
+        let currentPage = 0;
+        let totalPages = 0;
+        let regions = [];
+        let selectedRegion = null;
+
+        // File upload
+        document.getElementById('fileInput').addEventListener('change', async (e) => {
+            const file = e.target.files[0];
+            if (!file) return;
+
+            const formData = new FormData();
+            formData.append('file', file);
+
+            document.getElementById('content').innerHTML = '<div class="loading"><div class="spinner"></div><p>Uploading and analyzing PDF...</p></div>';
+
+            try {
+                const response = await fetch('/upload', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const data = await response.json();
+                
+                if (data.success) {
+                    currentPDF = data.session_id;
+                    totalPages = data.total_pages;
+                    currentPage = 0;
+                    
+                    document.getElementById('pageNav').style.display = 'flex';
+                    document.getElementById('downloadBtn').style.display = 'block';
+                    document.getElementById('editorPanel').style.display = 'flex';
+                    
+                    loadPage(0);
+                }
+            } catch (error) {
+                alert('Error uploading PDF: ' + error.message);
+            }
+        });
+
+        // Load page
+        async function loadPage(pageNum) {
+            document.getElementById('content').innerHTML = '<div class="loading"><div class="spinner"></div><p>Loading page...</p></div>';
+
+            try {
+                const response = await fetch(`/page/${pageNum}`);
+                const data = await response.json();
+
+                if (data.success) {
+                    regions = data.regions;
+                    renderPage(data);
+                    updatePageNav();
+                }
+            } catch (error) {
+                alert('Error loading page: ' + error.message);
+            }
+        }
+
+        // Render page
+        function renderPage(data) {
+            const content = document.getElementById('content');
+            
+            content.innerHTML = `
+                <div class="pdf-page" id="pdfPage" style="width: ${data.width}px; height: ${data.height}px; position: relative;">
+                </div>
+            `;
+
+            const pdfPage = document.getElementById('pdfPage');
+
+            // Add text regions as editable textareas overlaid on exact positions
+            data.regions.forEach(region => {
+                const regionDiv = document.createElement('div');
+                regionDiv.className = 'text-region';
+                regionDiv.dataset.regionId = region.id;
+                
+                const bbox = region.bbox;
+                // Position exactly as in the PDF
+                regionDiv.style.position = 'absolute';
+                regionDiv.style.left = bbox[0] + 'px';
+                regionDiv.style.top = bbox[1] + 'px';
+                regionDiv.style.width = (bbox[2] - bbox[0]) + 'px';
+                regionDiv.style.height = (bbox[3] - bbox[1]) + 'px';
+
+                const label = document.createElement('div');
+                label.className = 'region-label';
+                label.textContent = region.class_name;
+                regionDiv.appendChild(label);
+
+                // Create editable textarea
+                const textArea = document.createElement('textarea');
+                textArea.className = 'text-content';
+                
+                // Calculate font size to match the visual size in PDF (zoom factor = 2.0)
+                const visualFontSize = region.font_size * 2.0;
+                textArea.style.fontSize = visualFontSize + 'px';
+                textArea.style.lineHeight = '1.2';
+                textArea.style.fontFamily = 'serif';
+                
+                // Set color if available
+                if (region.color && region.color.length === 3) {
+                    textArea.style.color = `rgb(${region.color[0]}, ${region.color[1]}, ${region.color[2]})`;
+                }
+                
+                textArea.value = region.text;
+                textArea.dataset.originalText = region.text;
+                textArea.dataset.originalFontSize = region.font_size;
+                textArea.dataset.originalColor = JSON.stringify(region.color);
+                textArea.spellcheck = false;
+
+                // Handle input changes
+                textArea.addEventListener('input', async () => {
+                    if (textArea.value !== textArea.dataset.originalText) {
+                        regionDiv.classList.add('modified');
+                        await saveRegionText(region.id, textArea.value);
+                    } else {
+                        regionDiv.classList.remove('modified');
+                    }
+                });
+
+                // Handle focus
+                textArea.addEventListener('focus', () => {
+                    regionDiv.classList.add('editing');
+                    showRegionInfo(region);
+                });
+
+                textArea.addEventListener('blur', () => {
+                    regionDiv.classList.remove('editing');
+                });
+
+                regionDiv.appendChild(textArea);
+                pdfPage.appendChild(regionDiv);
+            });
+
+            updatePageStats(data.regions);
+        }
+
+        // Save region text
+        async function saveRegionText(regionId, newText) {
+            try {
+                await fetch('/update_region', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        page_num: currentPage,
+                        region_id: regionId,
+                        text: newText
+                    })
+                });
+
+                // Update local data
+                const region = regions.find(r => r.id === regionId);
+                if (region) {
+                    region.text = newText;
+                }
+
+                document.getElementById('statusText').textContent = 'Changes saved ✓';
+                
+                setTimeout(() => {
+                    document.getElementById('statusText').textContent = 'Ready';
+                }, 2000);
+
+            } catch (error) {
+                console.error('Error saving changes:', error);
+                document.getElementById('statusText').textContent = 'Error saving!';
+            }
+        }
+
+        // Show region info
+        function showRegionInfo(region) {
+            const selectedInfo = document.getElementById('selectedInfo');
+            const selectedDetails = document.getElementById('selectedDetails');
+            
+            selectedInfo.style.display = 'block';
+            selectedDetails.innerHTML = `
+                <strong>Type:</strong> ${region.class_name}<br>
+                <strong>Confidence:</strong> ${(region.confidence * 100).toFixed(1)}%<br>
+                <strong>Font Size:</strong> ${region.font_size.toFixed(1)}px<br>
+                <strong>Characters:</strong> ${region.text.length}
+            `;
+            
+            document.getElementById('statusText').textContent = `Editing: ${region.class_name}`;
+        }
+
+        // Update page statistics
+        function updatePageStats(regions) {
+            const statsContent = document.getElementById('statsContent');
+            const typeCounts = {};
+            
+            regions.forEach(r => {
+                typeCounts[r.class_name] = (typeCounts[r.class_name] || 0) + 1;
+            });
+            
+            let statsHTML = `<strong>Total Regions:</strong> ${regions.length}<br><br>`;
+            Object.entries(typeCounts).forEach(([type, count]) => {
+                statsHTML += `<strong>${type}:</strong> ${count}<br>`;
+            });
+            
+            statsContent.innerHTML = statsHTML;
+        }
+
+        // Page navigation
+        document.getElementById('prevPage').onclick = () => {
+            if (currentPage > 0) {
+                currentPage--;
+                loadPage(currentPage);
+                document.getElementById('selectedInfo').style.display = 'none';
+            }
+        };
+
+        document.getElementById('nextPage').onclick = () => {
+            if (currentPage < totalPages - 1) {
+                currentPage++;
+                loadPage(currentPage);
+                document.getElementById('selectedInfo').style.display = 'none';
+            }
+        };
+
+        function updatePageNav() {
+            document.getElementById('pageInfo').textContent = `Page ${currentPage + 1} of ${totalPages}`;
+            document.getElementById('prevPage').disabled = currentPage === 0;
+            document.getElementById('nextPage').disabled = currentPage === totalPages - 1;
+        }
+
+        // Download
+        document.getElementById('downloadBtn').onclick = async () => {
+            document.getElementById('statusText').textContent = 'Generating PDF...';
+            
+            try {
+                const response = await fetch('/download');
+                const blob = await response.blob();
+                
+                const url = window.URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'edited_document.pdf';
+                a.click();
+                
+                document.getElementById('statusText').textContent = 'PDF downloaded ✓';
+            } catch (error) {
+                alert('Error downloading PDF: ' + error.message);
+            }
+        };
+    </script>
+</body>
+</html>
